@@ -14,7 +14,7 @@ write code
 
 check how it works
 
-on this basis work on design document and umls and design and architecture
+on this basis work on design document and umls and design and architecture: https://www.qt.io/
 
 size of display window for different devices 
 
