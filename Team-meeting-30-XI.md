@@ -16,6 +16,8 @@ check how it works
 
 on this basis work on design document and umls and design and architecture
 
+size of display window for different devices 
+
 create headers for classes with placeholder for methods
 
 python documentation comments - triple-quote as multiline comments; there will be extracted as documentation
