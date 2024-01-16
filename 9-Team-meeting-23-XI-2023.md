@@ -4,7 +4,7 @@ meeting with teacher, his remarks:
 
 Types of punctuation marks - define them in file for user to change
 
-Possibility of exporting display in punct. marks (save as gif file) [przechwyc printscreen?]
+Possibility of exporting display in punct. marks (save as gif file) 
 
 csv format for export
 
